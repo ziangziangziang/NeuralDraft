@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="900.0" height="600.0" viewBox="0 0 900.0 600.0">
+<defs>
+<marker markerWidth="8.0" markerHeight="8.0" viewBox="-0.1 -0.5 1.0 1.0" orient="auto" id="arrowhead">
+<path d="M0,-0.5 L1,0 L0,0.5 Z" fill="#e74c3c" />
+</marker>
+</defs>
+<use xlink:href="#arrowhead" />
+<path d="M450.0,-132.0 L570.0,-132.0 L632.3538290724796,-96.00000000000006 L512.3538290724796,-96.00000000000006 Z" fill="#e8c4a8" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<path d="M570.0,-60.0 L632.3538290724796,-24.0 L632.3538290724796,-96.00000000000006 L570.0,-132.0 Z" fill="#a78d78" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<path d="M512.3538290724796,-24.0 L632.3538290724796,-24.0 L632.3538290724796,-96.00000000000006 L512.3538290724796,-96.00000000000006 Z" fill="#7f6b5c" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<text x="572.3538290724796" y="-102.60000000000005" font-size="11.0" fill="#1a1a2e" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif">LM Head</text>
+<path d="M450.0,48.0 L570.0,48.0 L632.3538290724796,83.99999999999997 L512.3538290724796,83.99999999999997 Z" fill="#f4a261" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<path d="M570.0,120.0 L632.3538290724796,155.99999999999997 L632.3538290724796,83.99999999999997 L570.0,48.0 Z" fill="#af7445" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<path d="M512.3538290724796,155.99999999999997 L632.3538290724796,155.99999999999997 L632.3538290724796,83.99999999999997 L512.3538290724796,83.99999999999997 Z" fill="#865935" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<text x="572.3538290724796" y="77.39999999999998" font-size="11.0" fill="#1a1a2e" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif">Transformer Block</text>
+<path d="M445.8,52.20000000000002 L565.8,52.20000000000002 L628.1538290724795,88.19999999999999 L508.1538290724796,88.19999999999999 Z" fill="none" stroke="#2c3e50" stroke-width="1.5" opacity="0.35" stroke-dasharray="4 2" />
+<path d="M565.8,124.19999999999999 L628.1538290724795,160.2 L628.1538290724795,88.19999999999999 L565.8,52.20000000000002 Z" fill="none" stroke="#2c3e50" stroke-width="1.5" opacity="0.35" stroke-dasharray="4 2" />
+<path d="M508.1538290724796,160.2 L628.1538290724795,160.2 L628.1538290724795,88.19999999999999 L508.1538290724796,88.19999999999999 Z" fill="none" stroke="#2c3e50" stroke-width="1.5" opacity="0.35" stroke-dasharray="4 2" />
+<path d="M441.6,56.400000000000034 L561.6,56.400000000000034 L623.9538290724796,92.4 L503.9538290724796,92.4 Z" fill="none" stroke="#2c3e50" stroke-width="1.5" opacity="0.35" stroke-dasharray="4 2" />
+<path d="M561.6,128.4 L623.9538290724796,164.4 L623.9538290724796,92.4 L561.6,56.400000000000034 Z" fill="none" stroke="#2c3e50" stroke-width="1.5" opacity="0.35" stroke-dasharray="4 2" />
+<path d="M503.9538290724796,164.4 L623.9538290724796,164.4 L623.9538290724796,92.4 L503.9538290724796,92.4 Z" fill="none" stroke="#2c3e50" stroke-width="1.5" opacity="0.35" stroke-dasharray="4 2" />
+<path d="M450.0,228.0 L570.0,228.0 L632.3538290724796,264.0 L512.3538290724796,264.0 Z" fill="#a8c8e8" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<path d="M570.0,300.0 L632.3538290724796,336.0 L632.3538290724796,264.0 L570.0,228.0 Z" fill="#7890a7" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<path d="M512.3538290724796,336.0 L632.3538290724796,336.0 L632.3538290724796,264.0 L512.3538290724796,264.0 Z" fill="#5c6e7f" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<text x="572.3538290724796" y="257.4" font-size="11.0" fill="#1a1a2e" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif">Token Embedding</text>
+<path d="M601.1769145362398,282.0 L481.1769145362398,101.99999999999997" stroke="#2c3e50" stroke-width="1.2" fill="none" marker-end="url(#arrowhead)" />
+<path d="M601.1769145362398,101.99999999999997 L481.1769145362398,-78.0" stroke="#2c3e50" stroke-width="1.2" fill="none" marker-end="url(#arrowhead)" />
+</svg>

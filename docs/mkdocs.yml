@@ -1,0 +1,56 @@
+site_name: NeuralDraft
+site_description: Publication-quality isometric neural network architecture diagrams
+site_url: https://neuraldraft.readthedocs.io
+repo_url: https://github.com/neuraldraft/neuraldraft
+docs_dir: .
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - content.code.annotate
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
+          options:
+            show_source: true
+            show_root_heading: true
+
+nav:
+  - Home: index.md
+  - Getting Started:
+      - Installation: guide/install.md
+      - Quickstart: guide/quickstart.md
+  - Guides:
+      - GGUF to SVG: guide/gguf_to_svg.md
+      - PyTorch to PDF: guide/pytorch_to_pdf.md
+      - HuggingFace to SVG: guide/hf_to_svg.md
+  - Gallery:
+      - Transformer (LLaMA): gallery/transformer.md
+      - VAE Funnel: gallery/vae.md
+      - U-Net: gallery/unet.md
+      - MoE Routing: gallery/moe.md
+      - MMDiT (Flux/SD3): gallery/mmdit.md
+  - API Reference:
+      - neuraldraft: api/index.md
+      - neuraldraft.core: api/core.md
+      - neuraldraft.ingestors: api/ingestors.md
+      - neuraldraft.layout: api/layout.md
+      - neuraldraft.styles: api/styles.md
+      - neuraldraft.skill: api/skill.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true

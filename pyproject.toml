@@ -1,0 +1,90 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "neuraldraft"
+version = "0.1.0"
+description = "Publication-quality isometric neural network architecture diagrams — a TikZ alternative."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["neural network", "architecture", "diagram", "isometric", "visualization", "svg"]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Visualization",
+]
+
+# Core deps — kept lightweight; no GPU or model-loading by default
+dependencies = [
+    "drawsvg>=2.3",
+    "pycairo>=1.25",
+    "numpy>=1.24",
+    "dataclasses-json>=0.6",
+]
+
+[project.optional-dependencies]
+# HuggingFace model ingestion + GGUF / safetensors ingestion
+hf = [
+    "transformers>=4.40",
+    "huggingface_hub>=0.22",
+    "safetensors>=0.4",
+    "gguf>=0.6",
+]
+# PyTorch FX ingestion
+torch = [
+    "torch>=2.2",
+]
+# All ingestors
+all = [
+    "neuraldraft[hf,torch]",
+]
+# Development
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+    "ruff>=0.4",
+    "mypy>=1.10",
+    "mkdocs>=1.6",
+    "mkdocs-material>=9.5",
+    "mkdocstrings[python]>=0.25",
+]
+
+[project.urls]
+Homepage = "https://github.com/neuraldraft/neuraldraft"
+Documentation = "https://neuraldraft.readthedocs.io"
+Repository = "https://github.com/neuraldraft/neuraldraft"
+"Bug Tracker" = "https://github.com/neuraldraft/neuraldraft/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/neuraldraft"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
+filterwarnings = ["ignore::DeprecationWarning"]
+markers = [
+    "integration: integration / E2E tests that require network access (excluded by default; run with -m integration)",
+    "network: tests that make real network requests",
+]
+
+[tool.ruff]
+src = ["src"]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = false
+ignore_missing_imports = true

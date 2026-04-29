@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="700" height="900" viewBox="0 0 700 900">
+<defs>
+<marker markerWidth="8.0" markerHeight="8.0" viewBox="-0.1 -0.5 1.0 1.0" orient="auto" id="arrowhead">
+<path d="M0,-0.5 L1,0 L0,0.5 Z" fill="#e74c3c" />
+</marker>
+</defs>
+<use xlink:href="#arrowhead" />
+<path d="M245.0,-1062.0 L455.0,-1062.0 L527.7461339178928,-1020.0 L317.74613391789285,-1020.0 Z" fill="#a2d2a4" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<path d="M455.0,-992.0 L527.7461339178928,-950.0 L527.7461339178928,-1020.0 L455.0,-1062.0 Z" fill="#749776" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<path d="M317.74613391789285,-950.0 L527.7461339178928,-950.0 L527.7461339178928,-1020.0 L317.74613391789285,-1020.0 Z" fill="#59735a" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<text x="422.74613391789285" y="-1026.6" font-size="11.0" fill="#1a1a2e" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif"><tspan x="422.74613391789285" dy="0em">Dec 3</tspan><tspan x="422.74613391789285" dy="1em">(512)</tspan></text>
+<path d="M283.5,-880.0 L416.5,-880.0 L489.24613391789285,-838.0 L356.24613391789285,-838.0 Z" fill="#a2d2a4" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<path d="M416.5,-810.0 L489.24613391789285,-768.0 L489.24613391789285,-838.0 L416.5,-880.0 Z" fill="#749776" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<path d="M356.24613391789285,-768.0 L489.24613391789285,-768.0 L489.24613391789285,-838.0 L356.24613391789285,-838.0 Z" fill="#59735a" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<text x="422.74613391789285" y="-844.6" font-size="11.0" fill="#1a1a2e" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif"><tspan x="422.74613391789285" dy="0em">Dec 2</tspan><tspan x="422.74613391789285" dy="1em">(256)</tspan></text>
+<path d="M302.75,-698.0 L397.25,-698.0 L469.99613391789285,-656.0 L375.49613391789285,-656.0 Z" fill="#a2d2a4" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<path d="M397.25,-628.0 L469.99613391789285,-586.0 L469.99613391789285,-656.0 L397.25,-698.0 Z" fill="#749776" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<path d="M375.49613391789285,-586.0 L469.99613391789285,-586.0 L469.99613391789285,-656.0 L375.49613391789285,-656.0 Z" fill="#59735a" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<text x="422.74613391789285" y="-662.6" font-size="11.0" fill="#1a1a2e" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif"><tspan x="422.74613391789285" dy="0em">Dec 1</tspan><tspan x="422.74613391789285" dy="1em">(128)</tspan></text>
+<path d="M312.375,-516.0 L387.625,-516.0 L460.37113391789285,-474.0000000000001 L385.12113391789285,-474.0000000000001 Z" fill="#d4a5d4" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<path d="M387.625,-446.0 L460.37113391789285,-404.00000000000006 L460.37113391789285,-474.0000000000001 L387.625,-516.0 Z" fill="#987698" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<path d="M385.12113391789285,-404.00000000000006 L460.37113391789285,-404.00000000000006 L460.37113391789285,-474.0000000000001 L385.12113391789285,-474.0000000000001 Z" fill="#745a74" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<text x="422.74613391789285" y="-480.60000000000014" font-size="11.0" fill="#1a1a2e" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif"><tspan x="422.74613391789285" dy="0em">Bottleneck</tspan><tspan x="422.74613391789285" dy="1em">(z=64)</tspan></text>
+<path d="M302.75,-334.0 L397.25,-334.0 L469.99613391789285,-292.00000000000006 L375.49613391789285,-292.00000000000006 Z" fill="#f4a261" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<path d="M397.25,-264.0 L469.99613391789285,-222.00000000000006 L469.99613391789285,-292.00000000000006 L397.25,-334.0 Z" fill="#af7445" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<path d="M375.49613391789285,-222.00000000000006 L469.99613391789285,-222.00000000000006 L469.99613391789285,-292.00000000000006 L375.49613391789285,-292.00000000000006 Z" fill="#865935" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<text x="422.74613391789285" y="-298.6000000000001" font-size="11.0" fill="#1a1a2e" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif"><tspan x="422.74613391789285" dy="0em">Enc 3</tspan><tspan x="422.74613391789285" dy="1em">(128)</tspan></text>
+<path d="M283.5,-152.0 L416.5,-152.0 L489.24613391789285,-110.0 L356.24613391789285,-110.0 Z" fill="#f4a261" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<path d="M416.5,-82.0 L489.24613391789285,-40.0 L489.24613391789285,-110.0 L416.5,-152.0 Z" fill="#af7445" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<path d="M356.24613391789285,-40.0 L489.24613391789285,-40.0 L489.24613391789285,-110.0 L356.24613391789285,-110.0 Z" fill="#865935" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<text x="422.74613391789285" y="-116.6" font-size="11.0" fill="#1a1a2e" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif"><tspan x="422.74613391789285" dy="0em">Enc 2</tspan><tspan x="422.74613391789285" dy="1em">(256)</tspan></text>
+<path d="M245.0,30.0 L455.0,30.0 L527.7461339178928,71.99999999999999 L317.74613391789285,71.99999999999999 Z" fill="#f4a261" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<path d="M455.0,100.0 L527.7461339178928,142.0 L527.7461339178928,71.99999999999999 L455.0,30.0 Z" fill="#af7445" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<path d="M317.74613391789285,142.0 L527.7461339178928,142.0 L527.7461339178928,71.99999999999999 L317.74613391789285,71.99999999999999 Z" fill="#865935" stroke="#2c3e50" stroke-width="1.5" opacity="1.0" />
+<text x="422.74613391789285" y="65.39999999999999" font-size="11.0" fill="#1a1a2e" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif"><tspan x="422.74613391789285" dy="0em">Enc 1</tspan><tspan x="422.74613391789285" dy="1em">(512)</tspan></text>
+<path d="M491.3730669589464,86.0 L319.8730669589464,-96.00000000000003" stroke="#2c3e50" stroke-width="1.2" fill="none" marker-end="url(#arrowhead)" />
+<path d="M452.8730669589464,-96.00000000000003 L339.1230669589464,-278.0" stroke="#2c3e50" stroke-width="1.2" fill="none" marker-end="url(#arrowhead)" />
+<path d="M433.6230669589464,-278.0 L348.7480669589464,-460.0" stroke="#2c3e50" stroke-width="1.2" fill="none" marker-end="url(#arrowhead)" />
+<path d="M423.9980669589464,-460.0 L339.1230669589464,-642.0" stroke="#2c3e50" stroke-width="1.2" fill="none" marker-end="url(#arrowhead)" />
+<path d="M433.6230669589464,-642.0 L319.8730669589464,-824.0" stroke="#2c3e50" stroke-width="1.2" fill="none" marker-end="url(#arrowhead)" />
+<path d="M452.8730669589464,-824.0 L281.3730669589464,-1006.0" stroke="#2c3e50" stroke-width="1.2" fill="none" marker-end="url(#arrowhead)" />
+</svg>

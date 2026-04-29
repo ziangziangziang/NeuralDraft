@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="900" height="900" viewBox="0 0 900 900">
+<defs>
+<marker markerWidth="8.0" markerHeight="8.0" viewBox="-0.1 -0.5 1.0 1.0" orient="auto" id="arrowhead">
+<path d="M0,-0.5 L1,0 L0,0.5 Z" fill="#e74c3c" />
+</marker>
+</defs>
+<use xlink:href="#arrowhead" />
+<path d="M450.0,-567.5000000000001 L549.0,-567.5000000000001 L596.6313972081441,-540.0000000000001 L497.6313972081441,-540.0000000000001 Z" fill="#2980b9" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M549.0,-518.0000000000001 L596.6313972081441,-490.5000000000001 L596.6313972081441,-540.0000000000001 L549.0,-567.5000000000001 Z" fill="#1d5c85" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M497.6313972081441,-490.5000000000001 L596.6313972081441,-490.5000000000001 L596.6313972081441,-540.0000000000001 L497.6313972081441,-540.0000000000001 Z" fill="#164665" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<text x="547.1313972081441" y="-546.6000000000001" font-size="11.0" fill="#ecf0f1" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif"><tspan x="547.1313972081441" dy="0em">Text</tspan><tspan x="547.1313972081441" dy="1em">Embed</tspan></text>
+<path d="M697.5,-567.5000000000001 L796.5,-567.5000000000001 L844.1313972081441,-540.0000000000001 L745.1313972081441,-540.0000000000001 Z" fill="#2980b9" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M796.5,-518.0000000000001 L844.1313972081441,-490.5000000000001 L844.1313972081441,-540.0000000000001 L796.5,-567.5000000000001 Z" fill="#1d5c85" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M745.1313972081441,-490.5000000000001 L844.1313972081441,-490.5000000000001 L844.1313972081441,-540.0000000000001 L745.1313972081441,-540.0000000000001 Z" fill="#164665" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<text x="794.6313972081441" y="-546.6000000000001" font-size="11.0" fill="#ecf0f1" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif"><tspan x="794.6313972081441" dy="0em">Img</tspan><tspan x="794.6313972081441" dy="1em">Embed</tspan></text>
+<path d="M450.0,-369.5 L549.0,-369.5 L596.6313972081441,-342.0 L497.6313972081441,-342.0 Z" fill="#9b59b6" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M549.0,-320.0 L596.6313972081441,-292.5 L596.6313972081441,-342.0 L549.0,-369.5 Z" fill="#6f4083" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M497.6313972081441,-292.5 L596.6313972081441,-292.5 L596.6313972081441,-342.0 L497.6313972081441,-342.0 Z" fill="#553064" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<text x="547.1313972081441" y="-348.6" font-size="11.0" fill="#ecf0f1" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif"><tspan x="547.1313972081441" dy="0em">Text</tspan><tspan x="547.1313972081441" dy="1em">Attn 1</tspan></text>
+<path d="M697.5,-369.5 L796.5,-369.5 L844.1313972081441,-342.0 L745.1313972081441,-342.0 Z" fill="#e67e22" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M796.5,-320.0 L844.1313972081441,-292.5 L844.1313972081441,-342.0 L796.5,-369.5 Z" fill="#a55a18" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M745.1313972081441,-292.5 L844.1313972081441,-292.5 L844.1313972081441,-342.0 L745.1313972081441,-342.0 Z" fill="#7e4512" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<text x="794.6313972081441" y="-348.6" font-size="11.0" fill="#ecf0f1" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif"><tspan x="794.6313972081441" dy="0em">Img</tspan><tspan x="794.6313972081441" dy="1em">Attn 1</tspan></text>
+<path d="M450.0,-281.50000000000006 L549.0,-281.50000000000006 L596.6313972081441,-254.00000000000006 L497.6313972081441,-254.00000000000006 Z" fill="#9b59b6" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M549.0,-232.0 L596.6313972081441,-204.5 L596.6313972081441,-254.00000000000006 L549.0,-281.50000000000006 Z" fill="#6f4083" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M497.6313972081441,-204.5 L596.6313972081441,-204.5 L596.6313972081441,-254.00000000000006 L497.6313972081441,-254.00000000000006 Z" fill="#553064" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<text x="547.1313972081441" y="-260.6000000000001" font-size="11.0" fill="#ecf0f1" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif"><tspan x="547.1313972081441" dy="0em">Text</tspan><tspan x="547.1313972081441" dy="1em">Attn 2</tspan></text>
+<path d="M697.5,-281.50000000000006 L796.5,-281.50000000000006 L844.1313972081441,-254.00000000000006 L745.1313972081441,-254.00000000000006 Z" fill="#e67e22" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M796.5,-232.0 L844.1313972081441,-204.5 L844.1313972081441,-254.00000000000006 L796.5,-281.50000000000006 Z" fill="#a55a18" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M745.1313972081441,-204.5 L844.1313972081441,-204.5 L844.1313972081441,-254.00000000000006 L745.1313972081441,-254.00000000000006 Z" fill="#7e4512" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<text x="794.6313972081441" y="-260.6000000000001" font-size="11.0" fill="#ecf0f1" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif"><tspan x="794.6313972081441" dy="0em">Img</tspan><tspan x="794.6313972081441" dy="1em">Attn 2</tspan></text>
+<path d="M450.0,-193.50000000000006 L549.0,-193.50000000000006 L596.6313972081441,-166.00000000000006 L497.6313972081441,-166.00000000000006 Z" fill="#9b59b6" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M549.0,-144.00000000000006 L596.6313972081441,-116.50000000000003 L596.6313972081441,-166.00000000000006 L549.0,-193.50000000000006 Z" fill="#6f4083" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M497.6313972081441,-116.50000000000003 L596.6313972081441,-116.50000000000003 L596.6313972081441,-166.00000000000006 L497.6313972081441,-166.00000000000006 Z" fill="#553064" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<text x="547.1313972081441" y="-172.60000000000005" font-size="11.0" fill="#ecf0f1" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif"><tspan x="547.1313972081441" dy="0em">Text</tspan><tspan x="547.1313972081441" dy="1em">Attn 3</tspan></text>
+<path d="M697.5,-193.50000000000006 L796.5,-193.50000000000006 L844.1313972081441,-166.00000000000006 L745.1313972081441,-166.00000000000006 Z" fill="#e67e22" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M796.5,-144.00000000000006 L844.1313972081441,-116.50000000000003 L844.1313972081441,-166.00000000000006 L796.5,-193.50000000000006 Z" fill="#a55a18" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M745.1313972081441,-116.50000000000003 L844.1313972081441,-116.50000000000003 L844.1313972081441,-166.00000000000006 L745.1313972081441,-166.00000000000006 Z" fill="#7e4512" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<text x="794.6313972081441" y="-172.60000000000005" font-size="11.0" fill="#ecf0f1" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif"><tspan x="794.6313972081441" dy="0em">Img</tspan><tspan x="794.6313972081441" dy="1em">Attn 3</tspan></text>
+<path d="M450.0,-105.50000000000003 L549.0,-105.50000000000003 L596.6313972081441,-78.00000000000003 L497.6313972081441,-78.00000000000003 Z" fill="#9b59b6" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M549.0,-56.0 L596.6313972081441,-28.5 L596.6313972081441,-78.00000000000003 L549.0,-105.50000000000003 Z" fill="#6f4083" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M497.6313972081441,-28.5 L596.6313972081441,-28.5 L596.6313972081441,-78.00000000000003 L497.6313972081441,-78.00000000000003 Z" fill="#553064" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<text x="547.1313972081441" y="-84.60000000000002" font-size="11.0" fill="#ecf0f1" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif"><tspan x="547.1313972081441" dy="0em">Text</tspan><tspan x="547.1313972081441" dy="1em">Attn 4</tspan></text>
+<path d="M697.5,-105.50000000000003 L796.5,-105.50000000000003 L844.1313972081441,-78.00000000000003 L745.1313972081441,-78.00000000000003 Z" fill="#e67e22" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M796.5,-56.0 L844.1313972081441,-28.5 L844.1313972081441,-78.00000000000003 L796.5,-105.50000000000003 Z" fill="#a55a18" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M745.1313972081441,-28.5 L844.1313972081441,-28.5 L844.1313972081441,-78.00000000000003 L745.1313972081441,-78.00000000000003 Z" fill="#7e4512" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<text x="794.6313972081441" y="-84.60000000000002" font-size="11.0" fill="#ecf0f1" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif"><tspan x="794.6313972081441" dy="0em">Img</tspan><tspan x="794.6313972081441" dy="1em">Attn 4</tspan></text>
+<path d="M450.0,-17.5 L549.0,-17.5 L596.6313972081441,10.0 L497.6313972081441,10.0 Z" fill="#9b59b6" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M549.0,32.0 L596.6313972081441,59.49999999999999 L596.6313972081441,10.0 L549.0,-17.5 Z" fill="#6f4083" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M497.6313972081441,59.49999999999999 L596.6313972081441,59.49999999999999 L596.6313972081441,10.0 L497.6313972081441,10.0 Z" fill="#553064" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<text x="547.1313972081441" y="3.4000000000000004" font-size="11.0" fill="#ecf0f1" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif"><tspan x="547.1313972081441" dy="0em">Text</tspan><tspan x="547.1313972081441" dy="1em">Attn 5</tspan></text>
+<path d="M697.5,-17.5 L796.5,-17.5 L844.1313972081441,10.0 L745.1313972081441,10.0 Z" fill="#e67e22" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M796.5,32.0 L844.1313972081441,59.49999999999999 L844.1313972081441,10.0 L796.5,-17.5 Z" fill="#a55a18" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M745.1313972081441,59.49999999999999 L844.1313972081441,59.49999999999999 L844.1313972081441,10.0 L745.1313972081441,10.0 Z" fill="#7e4512" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<text x="794.6313972081441" y="3.4000000000000004" font-size="11.0" fill="#ecf0f1" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif"><tspan x="794.6313972081441" dy="0em">Img</tspan><tspan x="794.6313972081441" dy="1em">Attn 5</tspan></text>
+<path d="M450.0,70.5 L549.0,70.5 L596.6313972081441,98.0 L497.6313972081441,98.0 Z" fill="#9b59b6" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M549.0,120.0 L596.6313972081441,147.5 L596.6313972081441,98.0 L549.0,70.5 Z" fill="#6f4083" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M497.6313972081441,147.5 L596.6313972081441,147.5 L596.6313972081441,98.0 L497.6313972081441,98.0 Z" fill="#553064" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<text x="547.1313972081441" y="91.4" font-size="11.0" fill="#ecf0f1" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif"><tspan x="547.1313972081441" dy="0em">Text</tspan><tspan x="547.1313972081441" dy="1em">Attn 6</tspan></text>
+<path d="M697.5,70.5 L796.5,70.5 L844.1313972081441,98.0 L745.1313972081441,98.0 Z" fill="#e67e22" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M796.5,120.0 L844.1313972081441,147.5 L844.1313972081441,98.0 L796.5,70.5 Z" fill="#a55a18" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M745.1313972081441,147.5 L844.1313972081441,147.5 L844.1313972081441,98.0 L745.1313972081441,98.0 Z" fill="#7e4512" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<text x="794.6313972081441" y="91.4" font-size="11.0" fill="#ecf0f1" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif"><tspan x="794.6313972081441" dy="0em">Img</tspan><tspan x="794.6313972081441" dy="1em">Attn 6</tspan></text>
+<path d="M573.75,158.5 L672.75,158.5 L720.3813972081441,186.0 L621.3813972081441,186.0 Z" fill="#d35400" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M672.75,208.0 L720.3813972081441,235.5 L720.3813972081441,186.0 L672.75,158.5 Z" fill="#973c00" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<path d="M621.3813972081441,235.5 L720.3813972081441,235.5 L720.3813972081441,186.0 L621.3813972081441,186.0 Z" fill="#742e00" stroke="#ecf0f1" stroke-width="1.2" opacity="1.0" />
+<text x="670.8813972081441" y="179.4" font-size="11.0" fill="#ecf0f1" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif"><tspan x="670.8813972081441" dy="0em">Output</tspan><tspan x="670.8813972081441" dy="1em">(merged)</tspan></text>
+<path d="M572.815698604072,-529.0 L473.81569860407205,-330.99999999999994" stroke="#ecf0f1" stroke-width="1.0" fill="none" marker-end="url(#arrowhead)" />
+<path d="M820.315698604072,-529.0 L721.315698604072,-330.99999999999994" stroke="#ecf0f1" stroke-width="1.0" fill="none" marker-end="url(#arrowhead)" />
+<path d="M572.815698604072,-330.99999999999994 L721.315698604072,-330.99999999999994" stroke="#e74c3c" stroke-width="1.5" fill="none" marker-end="url(#arrowhead)" />
+<text x="647.065698604072" y="-338.99999999999994" font-size="9.0" fill="#555" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif">Joint Attn</text>
+<path d="M572.815698604072,-330.99999999999994 L473.81569860407205,-243.00000000000006" stroke="#ecf0f1" stroke-width="1.0" fill="none" marker-end="url(#arrowhead)" />
+<path d="M820.315698604072,-330.99999999999994 L721.315698604072,-243.00000000000006" stroke="#ecf0f1" stroke-width="1.0" fill="none" marker-end="url(#arrowhead)" />
+<path d="M572.815698604072,-243.00000000000006 L721.315698604072,-243.00000000000006" stroke="#e74c3c" stroke-width="1.5" fill="none" marker-end="url(#arrowhead)" />
+<text x="647.065698604072" y="-251.00000000000006" font-size="9.0" fill="#555" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif">Joint Attn</text>
+<path d="M572.815698604072,-243.00000000000006 L473.81569860407205,-155.00000000000006" stroke="#ecf0f1" stroke-width="1.0" fill="none" marker-end="url(#arrowhead)" />
+<path d="M820.315698604072,-243.00000000000006 L721.315698604072,-155.00000000000006" stroke="#ecf0f1" stroke-width="1.0" fill="none" marker-end="url(#arrowhead)" />
+<path d="M572.815698604072,-155.00000000000006 L721.315698604072,-155.00000000000006" stroke="#e74c3c" stroke-width="1.5" fill="none" marker-end="url(#arrowhead)" />
+<text x="647.065698604072" y="-163.00000000000006" font-size="9.0" fill="#555" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif">Joint Attn</text>
+<path d="M572.815698604072,-155.00000000000006 L473.81569860407205,-67.00000000000003" stroke="#ecf0f1" stroke-width="1.0" fill="none" marker-end="url(#arrowhead)" />
+<path d="M820.315698604072,-155.00000000000006 L721.315698604072,-67.00000000000003" stroke="#ecf0f1" stroke-width="1.0" fill="none" marker-end="url(#arrowhead)" />
+<path d="M572.815698604072,-67.00000000000003 L721.315698604072,-67.00000000000003" stroke="#e74c3c" stroke-width="1.5" fill="none" marker-end="url(#arrowhead)" />
+<text x="647.065698604072" y="-75.00000000000003" font-size="9.0" fill="#555" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif">Joint Attn</text>
+<path d="M572.815698604072,-67.00000000000003 L473.81569860407205,20.999999999999986" stroke="#ecf0f1" stroke-width="1.0" fill="none" marker-end="url(#arrowhead)" />
+<path d="M820.315698604072,-67.00000000000003 L721.315698604072,20.999999999999986" stroke="#ecf0f1" stroke-width="1.0" fill="none" marker-end="url(#arrowhead)" />
+<path d="M572.815698604072,20.999999999999986 L721.315698604072,20.999999999999986" stroke="#e74c3c" stroke-width="1.5" fill="none" marker-end="url(#arrowhead)" />
+<text x="647.065698604072" y="12.999999999999986" font-size="9.0" fill="#555" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif">Joint Attn</text>
+<path d="M572.815698604072,20.999999999999986 L473.81569860407205,109.0" stroke="#ecf0f1" stroke-width="1.0" fill="none" marker-end="url(#arrowhead)" />
+<path d="M820.315698604072,20.999999999999986 L721.315698604072,109.0" stroke="#ecf0f1" stroke-width="1.0" fill="none" marker-end="url(#arrowhead)" />
+<path d="M572.815698604072,109.0 L721.315698604072,109.0" stroke="#e74c3c" stroke-width="1.5" fill="none" marker-end="url(#arrowhead)" />
+<text x="647.065698604072" y="101.0" font-size="9.0" fill="#555" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif">Joint Attn</text>
+<path d="M572.815698604072,109.0 L597.565698604072,197.0" stroke="#ecf0f1" stroke-width="1.0" fill="none" marker-end="url(#arrowhead)" />
+<path d="M820.315698604072,109.0 L597.565698604072,197.0" stroke="#ecf0f1" stroke-width="1.0" fill="none" marker-end="url(#arrowhead)" />
+</svg>
